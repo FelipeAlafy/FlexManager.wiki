@@ -46,3 +46,6 @@ Uma empresa com múltiplos funcionários, necessita de uma forma de cadastro dos
 ---
 * Os dados do seu empregado agora estão colocados, basta clicar no botão salvar na barra superior esquerda, para efetivar o cadastro. Não feche a aba sem antes salvar os dados, se não, será necessário o recadastramento.
 
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/c2bea627-3ecf-47ff-8085-e92316632866)
+
+-> O programa apaga automaticamente os dados após o clique no botão salvar para te dizer que o cliente foi salvo corretamente.

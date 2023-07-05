@@ -8,3 +8,21 @@
 -> Após isso, clique na aba empregados que abriu ao lado da aba inicio
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/1bc18857-3770-4670-ab98-b03118cc6da1)
+
+* O primeiro passo é selecionar o colaborador já existente.
+-> Para isso clique no ícone ao lado do campo nome como indicado na imagem:
+
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/6108e3d4-bcd4-4e93-b41f-4edb8c5fbcbd)
+
+--> Um menu de queda aparecerá com todos os funcionários já cadastrados. Basta Selecionar o qual se deseja editar:
+
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/c84eb431-64c5-483c-8b15-921fea913538)
+
+---> Após a seleção, o Flex Manager vai preencher automaticamente os campos abaixo:
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/3cc50fc6-600f-4b93-a4b9-5ea5d635cf56)
+
+--> Agora você pode fazer as alterações necessárias. Neste exemplo:
+
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/1ed56d87-ed02-40d2-8433-b1ae2bff7f29)
+
+---

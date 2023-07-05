@@ -1,0 +1,1 @@
+# Ajuda sobre a Página inicial do Flex Manager

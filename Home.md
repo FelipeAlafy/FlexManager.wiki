@@ -1,4 +1,4 @@
-Welcome to the FlexManager wiki!
+# Seja Bem vindo a seção de ajuda do Flex Manager
 
 ## Sumário:
 * [Página inicial]()

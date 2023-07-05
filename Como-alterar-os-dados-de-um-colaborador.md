@@ -26,3 +26,8 @@
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/1ed56d87-ed02-40d2-8433-b1ae2bff7f29)
 
 ---
+* Parabéns, você alterou os dados do seu empregado. Agora basta clicar no botão de salvar no campo superior esquerdo, para que os dados sejam efetivamente salvos. Atenção: Não feche a aba antes de salvar os dados se não será necessário recadastrar o cliente.
+
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/c2bea627-3ecf-47ff-8085-e92316632866)
+
+-> O programa apaga automaticamente os dados após o clique no botão salvar para te dizer que o cliente foi salvo corretamente.

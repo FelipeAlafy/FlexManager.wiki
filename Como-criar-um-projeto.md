@@ -171,6 +171,12 @@ Dentro da área
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/48c1e3b9-350f-43aa-aded-0ab6ee9366af)
 
+* ---> No campo de data de fabricação, nos deparamos com um calendário. Na parte superior esquerda do calendário podemos clicar nas setas para mudar o mês, já na parte superior direita podemos clicar nas setas para mudar o ano. Enquanto, na parte inferior podemos selecionar o dia desejado. Veja:
 
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/3008a381-7c6e-48b5-9aec-af60c330c73f)
 
-  
+ * ---> No campo de data de instalação, nos deparamos com um calendário. Na parte superior esquerda do calendário podemos clicar nas setas para mudar o mês, já na parte superior direita podemos clicar nas setas para mudar o ano. Enquanto, na parte inferior podemos selecionar o dia desejado. Veja:
+
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/484eb039-9d58-413d-b0a6-595156d60e0e)
+---
+* Agora que seu projeto está adicionado basta clicar no botão salvar na parte superior esquerda do Flex Manager

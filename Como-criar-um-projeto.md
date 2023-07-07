@@ -147,6 +147,7 @@ Dentro da área
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/a97975e1-fd2f-476c-a37b-64d538352d23)
 
 * ---> Após o clique na lixeira na barra de ferramentas:
+
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/f57cf29e-c0d5-4efc-a256-4d76c47a72be)
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/49350a30-5dcd-477a-9727-8fc0a5466083)

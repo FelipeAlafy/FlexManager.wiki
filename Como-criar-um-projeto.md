@@ -38,26 +38,26 @@ Dentro da área
 * No campo cliente encontramos uma caixa de seleção, quando clicamos nela podemos selecionar entre clientes que você cadastrou:
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/3a5c6546-c40f-4ea5-97fe-7b7046fe49a4)
 
--> Após o primeiro clique:
+* -> Após o primeiro clique:
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/9c493001-54b5-4b6a-aade-a76461050338)
 
---> Após a seleção:
+* --> Após a seleção:
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/bb7ded52-28d0-4765-a3cd-c2c7f08cd19f)
 
 * No campo CEP, você deve colocar o cep do endereço do projeto, o Flex Manager é capaz de preencher os dados de endereço automaticamente a partir do CEP provido por você, após preencher o dado do cep basta clicar em _**"enter"**_ dentro do campo cep para que ele busque os dados. Lembre-se para usar essa funcionalidade seu computador deve estar conectado a internet.
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/1228cc0a-020c-4e72-b6d5-629a10b23ffc)
 
--> Após o preenchimento:
+* -> Após o preenchimento:
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/21ff25f0-8f81-4321-8e42-c79cd00fdca5)
 
--> Após o _**"enter"**_:
+* -> Após o _**"enter"**_:
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/38e00c8e-6c46-4451-958a-0a4c54a8f399)
 
---> Caso seja necessário você ainda pode modificar manualmente os endereços.
+* --> Caso seja necessário você ainda pode modificar manualmente os endereços.
 
 * O campo número e complemento referem-se ao endereço do seu projeto, note que eles não são preenchidos automaticamente com o campo CEP, portanto, você deve completa-los manualmente. Note ainda, que o campo número deve ser preenchido por apenas números. Já o campo complemento pode ser preenchido por qualquer valor, numérico ou textual.
 
@@ -66,11 +66,11 @@ Dentro da área
 * No campo Status do Projeto encontramos uma caixa de seleção, quando clicamos nela podemos selecionar entre vários estados no qual esse projeto se encontra:
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/c6d50e62-758d-4254-aaf3-842d62bf766f)
 
--> Após o primeiro clique:
+* -> Após o primeiro clique:
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/240029d5-0b6c-4359-834a-d261d0c8e175)
 
---> Após a seleção:
+* --> Após a seleção:
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/b3938edd-0742-498e-bae3-7c7db2df2ad4)
 
@@ -179,4 +179,8 @@ Dentro da área
 
 ![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/484eb039-9d58-413d-b0a6-595156d60e0e)
 ---
-* Agora que seu projeto está adicionado basta clicar no botão salvar na parte superior esquerda do Flex Manager
+* Parabéns, você colocou todos os dados do projeto. Agora basta clicar no botão de salvar no campo superior esquerdo, para que os dados sejam efetivamente salvos. Atenção: Não feche a aba antes de salvar os dados se não será necessário recadastrar o projeto.
+
+![image](https://github.com/FelipeAlafy/FlexManager/assets/69154350/c2bea627-3ecf-47ff-8085-e92316632866)
+
+* -> O programa apaga automaticamente os dados após o clique no botão salvar para te dizer que o cliente foi salvo corretamente.
